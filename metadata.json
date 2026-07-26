@@ -3,5 +3,5 @@
   "name": "Aura Floating Pill",
   "description": "A glassmorphic floating pill with non-repeating message cycling.",
   "shell-version": ["45", "46", "47", "48", "49", "50"],
-  "version": 1
+  "url": "https://github.com/YOUR_USERNAME/aura-floating-pill"
 }
